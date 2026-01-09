@@ -7,6 +7,8 @@ A **domain** is a logical grouping of computers, users, and resources.
 
 **Active Directory** is a service that authenticates and authorizes all users, computers, and resources within a domain.
 
+## Acknowledgments
+This lab was created using [East Charmer's Windows Server Lab series](https://www.youtube.com/playlist?list=PLAdEnQWAAbfXMY2D4HVZOe-ChfTKmaJfQ).
 
 ## Operating Systems
 - Windows 11 (x86-64)
